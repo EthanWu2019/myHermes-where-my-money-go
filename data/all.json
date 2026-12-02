@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-11-30T23:12:34-06:00",
-  "rate": 6.667649,
+  "updatedAt": "2026-12-01T23:11:56-06:00",
+  "rate": 6.677358,
   "entries": [
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 128,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-02",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月02日网上支付支取人民币128.00元,交易后余额25623.64【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 1000,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-02",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月02日网上支付支取人民币1000.00元,交易后余额25751.64【中国银行】"
+    },
+    {
+      "name": "2026-11-30 房租",
+      "amount": 652.12,
+      "currency": "USD",
+      "type": "支出",
+      "category": "房租 🏠",
+      "date": "2026-11-30",
+      "note": "Zelle payment to                                             LIUZHAN YANG                                               for                                                         \"Chengze Wu\";                                               Conf# mijqelsw9\nsf:TRN-2efc0574-49d0-4d26-adc6-e37fb315699f"
+    },
+    {
+      "name": "2026-11-30 Uber Eats",
+      "amount": 45.68,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-11-30",
+      "note": "PURCHASE   1129 UBER   *EATS                                HELP.UBER.COMCA XXXXX2963XXXXXXXXXX2114\nsf:TRN-37616992-e918-4907-8219-441b9925e2cd"
+    },
+    {
+      "name": "2026-11-30 Best Buy",
+      "amount": 598.48,
+      "currency": "USD",
+      "type": "支出",
+      "category": "电商 🛒",
+      "date": "2026-11-30",
+      "note": "CHECKCARD  1129 BESTBUYXXXXX0049303                         BESTBUY.COM  MN XXXXX0663XXXXXXXXXX8375\nsf:TRN-b6d7bbd1-a09c-4848-bdfe-43aa47dc4173"
+    },
+    {
+      "name": "2026-11-30 Best Buy",
+      "amount": 7.44,
+      "currency": "USD",
+      "type": "收入",
+      "category": "电商 🛒",
+      "date": "2026-11-30",
+      "note": "CHECKCARD  1128 BESTBUYXXXXX4656594                         RICHFIELD    MN XXXXX0663XXXXXXXXXX0692\nsf:TRN-a0bf5be9-9ebe-426b-b8e8-47e94b19d207"
+    },
     {
       "name": "工资",
       "amount": 4990,
