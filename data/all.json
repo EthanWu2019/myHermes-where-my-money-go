@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-04T23:10:11-06:00",
-  "rate": 6.68063,
+  "updatedAt": "2026-12-05T23:10:22-06:00",
+  "rate": 6.685924,
   "entries": [
+    {
+      "name": "借记卡入账 (账户9602)",
+      "amount": 0.67,
+      "currency": "RMB",
+      "type": "收入",
+      "category": "其他 📦",
+      "date": "2026-12-06",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月06日网上支付收入人民币0.67元,交易后余额30541.08【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 451.37,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-06",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月06日网上支付支取人民币451.37元,交易后余额30540.41【中国银行】"
+    },
+    {
+      "name": "借记卡入账 (账户9602)",
+      "amount": 1836.16,
+      "currency": "RMB",
+      "type": "收入",
+      "category": "其他 📦",
+      "date": "2026-12-06",
+      "note": "中行短信原文: 您的借记卡/账户9602于12月06日银联入账人民币1836.16元（吴承泽）,交易后余额30991.78【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 6671,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-05",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月05日网上支付支取人民币6671.00元,交易后余额29155.62【中国银行】"
+    },
     {
       "name": "工资",
       "amount": 20000,
@@ -75,6 +111,42 @@
       "note": "中行短信原文: 您的借记卡账户9602，于12月05日网上支付支取人民币30.00元,交易后余额17131.70【中国银行】"
     },
     {
+      "name": "2026-12-04 Lemonade",
+      "amount": 16.38,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-04",
+      "note": "Lemonade Inc     DES:PAYMENT    ID:PAYMENT                   INDN:Chengze Wu              CO ID:XXXXX69673 WEB\nsf:TRN-51089e90-ae34-4048-bff5-1f5b66c659c0"
+    },
+    {
+      "name": "2026-12-04 iCloud 存储",
+      "amount": 6.99,
+      "currency": "USD",
+      "type": "支出",
+      "category": "月扣 🔄",
+      "date": "2026-12-04",
+      "note": "PURCHASE   1203 APPLE.COM/BILL                              866-712-7753 CA XXXXX1663XXXXXXXXXX8147\nsf:TRN-55742e2e-c14f-4d97-a890-b84174d048c5"
+    },
+    {
+      "name": "2026-12-04 iCloud 存储",
+      "amount": 9.99,
+      "currency": "USD",
+      "type": "支出",
+      "category": "月扣 🔄",
+      "date": "2026-12-04",
+      "note": "PURCHASE   1203 APPLE.COM/BILL                              866-712-7753 CA XXXXX1663XXXXXXXXXX4256 RECURRING\nsf:TRN-79c3464b-12b9-48c9-9a6e-22280fdeb16e"
+    },
+    {
+      "name": "2026-12-04 Nami Ramen",
+      "amount": 18.99,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-04",
+      "note": "MOBILE PURCHASE 1203  TST* NAMI RAMEN                       SAINT LOUIS  MO XXXXX4663XXXXXXXXXX7447\nsf:TRN-e816b9e1-869b-4991-8fc2-3e9bb884ff47"
+    },
+    {
       "name": "借记卡网上支付 (账户9602)",
       "amount": 6661,
       "currency": "RMB",
@@ -118,6 +190,15 @@
       "category": "其他 📦",
       "date": "2026-12-03",
       "note": "中行短信原文: 您的借记卡账户9602，于12月03日网上支付支取人民币68.00元,交易后余额25488.70【中国银行】"
+    },
+    {
+      "name": "2026-12-02 Amazon",
+      "amount": 39.88,
+      "currency": "USD",
+      "type": "支出",
+      "category": "电商 🛒",
+      "date": "2026-12-02",
+      "note": "PURCHASE   1201 AMAZON MKTPL*VV1CH4HG3                      Amzn.com/billWA XXXXX1663XXXXXXXXXX1239\nsf:TRN-6db3b4fe-5af9-4f68-9987-80b592351fca"
     },
     {
       "name": "借记卡网上支付 (账户9602)",
