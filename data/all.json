@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:10:15-06:00",
+  "updatedAt": "2026-12-09T23:48:28-06:00",
   "rate": 6.68555,
   "entries": [
     {
@@ -57,7 +57,7 @@
       "note": "Zelle payment to                                             Paul Salon                                                 Conf# nr1ozro7q\nsf:TRN-09b44a57-787b-487e-bd6d-1457e14b0902"
     },
     {
-      "name": "2026-12-08 PURCHASE   1205 PayPal *BOOKING BOOKING                     XXXXX369001     XXXXX6963XXX…",
+      "name": "2026-12-08 PayPal *BOOKING",
       "amount": 197.74,
       "currency": "USD",
       "type": "支出",
