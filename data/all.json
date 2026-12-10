@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-08T23:10:34-06:00",
-  "rate": 6.684937,
+  "updatedAt": "2026-12-09T23:10:15-06:00",
+  "rate": 6.68555,
   "entries": [
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 1335,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-10",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月10日网上支付支取人民币1335.00元,交易后余额14816.87【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 30,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-10",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月10日网上支付支取人民币30.00元,交易后余额16151.87【中国银行】"
+    },
     {
       "name": "借记卡网上支付 (账户9602)",
       "amount": 198,
@@ -19,6 +37,42 @@
       "category": "其他 📦",
       "date": "2026-12-09",
       "note": "中行短信原文: 您的借记卡账户9602，于12月09日网上支付支取人民币30.00元,交易后余额16379.87【中国银行】"
+    },
+    {
+      "name": "2026-12-08 Schnucks",
+      "amount": 121.43,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-08",
+      "note": "SCHNUCKS RICHM  12/08 #XXXXX5663 MOBILE PURCHASE            SCHNUCKS RICHMON   CLAYTON       MO\nsf:TRN-ec69770a-3ce3-419d-ab3d-01af61c5404d"
+    },
+    {
+      "name": "2026-12-08 Zelle 转出",
+      "amount": 12,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-08",
+      "note": "Zelle payment to                                             Paul Salon                                                 Conf# nr1ozro7q\nsf:TRN-09b44a57-787b-487e-bd6d-1457e14b0902"
+    },
+    {
+      "name": "2026-12-08 PURCHASE   1205 PayPal *BOOKING BOOKING                     XXXXX369001     XXXXX6963XXX…",
+      "amount": 197.74,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-08",
+      "note": "PURCHASE   1205 PAYPAL *BOOKING BOOKING                     XXXXX369001     XXXXX6963XXXXXXXXXX9193\nsf:TRN-63d9dc1a-fdfe-43ae-905c-46f3623f6988"
+    },
+    {
+      "name": "2026-12-08 Best Buy",
+      "amount": 87.21,
+      "currency": "USD",
+      "type": "收入",
+      "category": "电商 🛒",
+      "date": "2026-12-08",
+      "note": "CHECKCARD  1207 BESTBUYXXXXX0049303                         888-BESTBUY  MN XXXXX0663XXXXXXXXXX6881\nsf:TRN-52e57dea-0e5f-45f8-9fce-61cf97602244"
     },
     {
       "name": "借记卡网上支付 (账户9602)",
