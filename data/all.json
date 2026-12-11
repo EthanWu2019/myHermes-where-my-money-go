@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-09T23:48:28-06:00",
-  "rate": 6.68555,
+  "updatedAt": "2026-12-10T23:10:18-06:00",
+  "rate": 6.688236,
   "entries": [
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 1336,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-11",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月11日网上支付支取人民币1336.00元,交易后余额12989.40【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 491.47,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-11",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月11日网上支付支取人民币491.47元,交易后余额14325.40【中国银行】"
+    },
     {
       "name": "借记卡网上支付 (账户9602)",
       "amount": 1335,
@@ -19,6 +37,42 @@
       "category": "其他 📦",
       "date": "2026-12-10",
       "note": "中行短信原文: 您的借记卡账户9602，于12月10日网上支付支取人民币30.00元,交易后余额16151.87【中国银行】"
+    },
+    {
+      "name": "2026-12-09 DoorDash",
+      "amount": 9.99,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-09",
+      "note": "PURCHASE   1208 DD *DOORDASHDASHPASS                        DOORDASH.COM CA XXXXX3463XXXXXXXXXX3948\nsf:TRN-8ce51dae-040f-4242-9191-ebb22fc2a337"
+    },
+    {
+      "name": "2026-12-09 Zelle 收款",
+      "amount": 27,
+      "currency": "USD",
+      "type": "收入",
+      "category": "其他 📦",
+      "date": "2026-12-09",
+      "note": "Zelle payment from                                          MINGZHI XIE                                                 Conf# ss1scvowc\nsf:TRN-cd06c9d0-8f0f-45e0-97b7-95bccb279385"
+    },
+    {
+      "name": "2026-12-09 Zelle 收款",
+      "amount": 27,
+      "currency": "USD",
+      "type": "收入",
+      "category": "其他 📦",
+      "date": "2026-12-09",
+      "note": "Zelle payment from                                          ZHIYU HAN                                                   Conf# rqz0ljif2\nsf:TRN-c27d2ad7-580f-42bf-b299-221a792e7bc6"
+    },
+    {
+      "name": "2026-12-09 Zelle 收款",
+      "amount": 27,
+      "currency": "USD",
+      "type": "收入",
+      "category": "其他 📦",
+      "date": "2026-12-09",
+      "note": "Zelle payment from                                           WEIHANG HUANG                                              for                                                         \"y\";                                                        Conf# 99d5vqc1w\nsf:TRN-0e1aff19-6639-4ae7-94b2-6c0cc84382a9"
     },
     {
       "name": "借记卡网上支付 (账户9602)",
