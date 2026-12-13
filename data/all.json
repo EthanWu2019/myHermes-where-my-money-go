@@ -1,7 +1,106 @@
 {
-  "updatedAt": "2026-12-11T23:10:23-06:00",
-  "rate": 6.692041,
+  "updatedAt": "2026-12-12T23:11:39-06:00",
+  "rate": 6.6956,
   "entries": [
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 30,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-13",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月13日网上支付支取人民币30.00元,交易后余额12959.40【中国银行】"
+    },
+    {
+      "name": "2026-12-11 iCloud 存储",
+      "amount": 19.99,
+      "currency": "USD",
+      "type": "支出",
+      "category": "月扣 🔄",
+      "date": "2026-12-11",
+      "note": "PURCHASE   1210 APPLE.COM/BILL                              866-712-7753 CA XXXXX1663XXXXXXXXXX6064 RECURRING\nsf:TRN-ef26f3db-8e73-427c-a3f5-e51a5674ced2"
+    },
+    {
+      "name": "2026-12-11 Amazon",
+      "amount": 12.69,
+      "currency": "USD",
+      "type": "支出",
+      "category": "电商 🛒",
+      "date": "2026-12-11",
+      "note": "PURCHASE   1211 AMAZON RETA* 7C3EA0OO3                      WWW.AMAZON.COWA XXXXX3463XXXXXXXXXX4911\nsf:TRN-36022922-8044-42e0-8d11-6f8f6c87034f"
+    },
+    {
+      "name": "2026-12-11 Amazon",
+      "amount": 11.6,
+      "currency": "USD",
+      "type": "支出",
+      "category": "电商 🛒",
+      "date": "2026-12-11",
+      "note": "PURCHASE   1210 AMAZON RETA* IS0131523                      WWW.AMAZON.COWA XXXXX3463XXXXXXXXXX4331\nsf:TRN-94a4a176-06b8-45d6-9a83-2eec50d425fc"
+    },
+    {
+      "name": "2026-12-11 Amazon",
+      "amount": 6.02,
+      "currency": "USD",
+      "type": "支出",
+      "category": "电商 🛒",
+      "date": "2026-12-11",
+      "note": "PURCHASE   1210 AMAZON RETA* N296F0GL3                      WWW.AMAZON.COWA XXXXX3463XXXXXXXXXX3790\nsf:TRN-d5387f7f-df3b-45e2-a161-94b07f767a7f"
+    },
+    {
+      "name": "2026-12-11 Amazon",
+      "amount": 21.36,
+      "currency": "USD",
+      "type": "支出",
+      "category": "电商 🛒",
+      "date": "2026-12-11",
+      "note": "PURCHASE   1211 AMAZON MKTPL*VD8A00KT3                      Amzn.com/billWA XXXXX1663XXXXXXXXXX5665\nsf:TRN-7406fc16-9811-445a-bdb3-47b6ed31b9ec"
+    },
+    {
+      "name": "2026-12-11 Cricket Wireless",
+      "amount": 135,
+      "currency": "USD",
+      "type": "支出",
+      "category": "月扣 🔄",
+      "date": "2026-12-11",
+      "note": "PURCHASE   1210 CRICKET WIRELESS                            855-246-2461 FL XXXXX1663XXXXXXXXXX2178\nsf:TRN-583b6b55-155a-4153-8574-bb69bde1ef34"
+    },
+    {
+      "name": "2026-12-11 iCloud 存储",
+      "amount": 9.2,
+      "currency": "USD",
+      "type": "收入",
+      "category": "月扣 🔄",
+      "date": "2026-12-11",
+      "note": "CHECKCARD  1210 APPLE.COM/BILL                              866-712-7753 CA XXXXX1663XXXXXXXXXX2459\nsf:TRN-94d6c44c-21f5-435a-8bb3-49d52cacf15d"
+    },
+    {
+      "name": "2026-12-11 iCloud 存储",
+      "amount": 14.86,
+      "currency": "USD",
+      "type": "收入",
+      "category": "月扣 🔄",
+      "date": "2026-12-11",
+      "note": "CHECKCARD  1210 APPLE.COM/BILL                              866-712-7753 CA XXXXX1663XXXXXXXXXX5120\nsf:TRN-2e422748-34dd-43d4-8e4f-09f9ce870c0d"
+    },
+    {
+      "name": "2026-12-11 iCloud 存储",
+      "amount": 17.47,
+      "currency": "USD",
+      "type": "收入",
+      "category": "月扣 🔄",
+      "date": "2026-12-11",
+      "note": "PURCHASE REFUND 1210  APPLE.COM/BILL                        866-712-7753 CA XXXXX1663XXXXXXXXXX5252\nsf:TRN-a0d1a08e-7be0-466b-a130-6e220b140b41"
+    },
+    {
+      "name": "2026-12-11 月费",
+      "amount": 8,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-11",
+      "note": "Monthly Maintenance Fee\nsf:TRN-d1707dad-b635-4145-92cf-efba4f7e48bb"
+    },
     {
       "name": "借记卡网上支付 (账户9602)",
       "amount": 1336,
