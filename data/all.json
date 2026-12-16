@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-14T23:11:41-06:00",
-  "rate": 6.701737,
+  "updatedAt": "2026-12-15T23:11:17-06:00",
+  "rate": 6.707307,
   "entries": [
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 648,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-16",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月16日网上支付支取人民币648.00元,交易后余额7931.60【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 128,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-16",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月16日网上支付支取人民币128.00元,交易后余额8579.60【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 3340,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-16",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月16日网上支付支取人民币3340.00元,交易后余额8707.60【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 328,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-16",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月16日网上支付支取人民币328.00元,交易后余额12047.60【中国银行】"
+    },
     {
       "name": "借记卡网上支付 (账户9602)",
       "amount": 165.8,
@@ -10,6 +46,33 @@
       "category": "其他 📦",
       "date": "2026-12-15",
       "note": "中行短信原文: 您的借记卡账户9602，于12月15日网上支付支取人民币165.80元,交易后余额12375.60【中国银行】"
+    },
+    {
+      "name": "2026-12-14 月费",
+      "amount": 12,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-14",
+      "note": "Monthly Maintenance Fee\nsf:TRN-761f37bd-0e97-410f-b386-a6950fc686d6"
+    },
+    {
+      "name": "2026-12-14 Uber Eats",
+      "amount": 43.63,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-14",
+      "note": "PURCHASE   1213 UBER *EATS HELP.UBER.CO                     XXX-XX28996  CA XXXXX2963XXXXXXXXXX0221\nsf:TRN-e6f292c8-617f-45f3-8a4e-cc84b06496e4"
+    },
+    {
+      "name": "2026-12-14 Zelle 收款",
+      "amount": 27,
+      "currency": "USD",
+      "type": "收入",
+      "category": "其他 📦",
+      "date": "2026-12-14",
+      "note": "Zelle payment from                                          YUHANG ZHANG                                                Conf# fyovuf9cu\nsf:TRN-56bc24f2-38c9-4f81-95c0-d9685411268a"
     },
     {
       "name": "借记卡网上支付 (账户9602)",
