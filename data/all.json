@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-16T23:11:17-06:00",
-  "rate": 6.711881,
+  "updatedAt": "2026-12-17T23:11:18-06:00",
+  "rate": 6.713024,
   "entries": [
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 1530.21,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-18",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月18日网上支付支取人民币1530.21元,交易后余额6333.39【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 68,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-18",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月18日网上支付支取人民币68.00元,交易后余额7863.60【中国银行】"
+    },
+    {
+      "name": "2026-12-16 Uber Eats",
+      "amount": 49.51,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-16",
+      "note": "PURCHASE   1216 UBER *EATS HELP.UBER.CO                     XXX-XX28996  CA XXXXX2963XXXXXXXXXX5061\nsf:TRN-34e47115-c332-4ffe-a665-1ff8d07ad059"
+    },
+    {
+      "name": "2026-12-16 Amazon",
+      "amount": 26.63,
+      "currency": "USD",
+      "type": "支出",
+      "category": "电商 🛒",
+      "date": "2026-12-16",
+      "note": "PURCHASE   1215 AMAZON MKTPL*Q513V4Z13                      Amzn.com/billWA XXXXX1663XXXXXXXXXX7664\nsf:TRN-f7804f1b-de63-48c5-b4b3-83075b8e7968"
+    },
     {
       "name": "借记卡网上支付 (账户9602)",
       "amount": 648,
