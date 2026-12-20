@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T23:11:22-06:00",
-  "rate": 6.71033,
+  "updatedAt": "2026-12-19T23:06:19-06:00",
+  "rate": 6.713517,
   "entries": [
     {
       "name": "借记卡网上支付 (账户9602)",
@@ -10,6 +10,33 @@
       "category": "其他 📦",
       "date": "2026-12-19",
       "note": "中行短信原文: 您的借记卡账户9602，于12月19日网上支付支取人民币3353.00元,交易后余额2980.39【中国银行】"
+    },
+    {
+      "name": "2026-12-18 Uber Eats",
+      "amount": 29.56,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-18",
+      "note": "PURCHASE   1217 UBER *EATS HELP.UBER.CO                     XXX-XX28996  CA XXXXX2963XXXXXXXXXX1229\nsf:TRN-7758aeda-2048-4bcf-ae6b-066a868b7c6d"
+    },
+    {
+      "name": "2026-12-18 Uber 打车",
+      "amount": 35.74,
+      "currency": "USD",
+      "type": "支出",
+      "category": "交通 🚕",
+      "date": "2026-12-18",
+      "note": "PURCHASE   1217 UBER   *TRIP                                HELP.UBER.COMCA XXXXX2963XXXXXXXXXX0099\nsf:TRN-66596c4a-77e9-4407-be05-ba009e3966b5"
+    },
+    {
+      "name": "2026-12-18 Uber 打车",
+      "amount": 26.93,
+      "currency": "USD",
+      "type": "支出",
+      "category": "交通 🚕",
+      "date": "2026-12-18",
+      "note": "PURCHASE   1217 UBER   *TRIP                                HELP.UBER.COMCA XXXXX2963XXXXXXXXXX1892\nsf:TRN-c37a19fd-1661-4817-9629-381cac96c7a1"
     },
     {
       "name": "借记卡网上支付 (账户9602)",
