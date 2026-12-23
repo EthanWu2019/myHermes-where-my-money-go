@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T23:11:22-06:00",
-  "rate": 6.71205,
+  "updatedAt": "2026-12-22T23:06:31-06:00",
+  "rate": 6.712404,
   "entries": [
     {
       "name": "借记卡网上支付 (账户9602)",
@@ -10,6 +10,195 @@
       "category": "其他 📦",
       "date": "2026-12-22",
       "note": "中行短信原文: 您的借记卡账户9602，于12月22日网上支付支取人民币128.00元,交易后余额875.77【中国银行】"
+    },
+    {
+      "name": "2026-12-21 RIBA",
+      "amount": 0.07,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  RIBA FISH AND CHIPS                   AUCKLAND        XXXXX0263XXXXXXXXXX0065                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-eaf460d0-49a9-4597-b066-760b50ede9e3"
+    },
+    {
+      "name": "2026-12-21 RIBA",
+      "amount": 0.11,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  RIBA FISH AND CHIPS                   AUCKLAND        XXXXX0263XXXXXXXXXX3533                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-f74f807c-52ca-4913-8581-4c14e04035b0"
+    },
+    {
+      "name": "2026-12-21 天马超市",
+      "amount": 0.16,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  SKYMART SUPERETTE                     OREWA           XXXXX0263XXXXXXXXXX3461                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-c6f40346-e8e8-4e2c-a9c7-aa71a3057486"
+    },
+    {
+      "name": "2026-12-21 RIBA",
+      "amount": 0.36,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  RIBA FISH AND CHIPS                   AUCKLAND        XXXXX0263XXXXXXXXXX9208                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-9860925a-5704-43ef-9892-98c54a818453"
+    },
+    {
+      "name": "2026-12-21 Hudson",
+      "amount": 0.4,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "PURCHASE   1220 Hudsons AKL Airport                         Auckland        XXXXX4163XXXXXXXXXX6059                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-19ffb594-f7b8-4acf-a036-7a46543e4968"
+    },
+    {
+      "name": "2026-12-21 沃尔沃斯",
+      "amount": 0.41,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1220  WOOLWORTHS NZ/                        MOORHOUSE                                                   INTERNATIONAL TRANSACTION FEE\nsf:TRN-559046a9-54a0-48eb-8842-e43c3d545f23"
+    },
+    {
+      "name": "2026-12-21 RIBA",
+      "amount": 0.62,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  RIBA FISH AND CHIPS                   AUCKLAND        XXXXX0263XXXXXXXXXX0570                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-53a94b4a-9f18-47a0-ab13-83dea2defbf4"
+    },
+    {
+      "name": "2026-12-21 KFC",
+      "amount": 0.72,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  KFC FORT ST - 618                     AUCKLAND        XXXXX4663XXXXXXXXXX0633                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-f8a70943-e7ae-4ff0-b3bb-373b0da517bd"
+    },
+    {
+      "name": "2026-12-21 DOMI",
+      "amount": 0.74,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1220  DOMI                                  CHRISTCHURCH    XXXXX0263XXXXXXXXXX7573                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-f53812ba-9f02-496c-ab3d-258a3c3f12e1"
+    },
+    {
+      "name": "2026-12-21 Uber 打车",
+      "amount": 0.95,
+      "currency": "USD",
+      "type": "支出",
+      "category": "交通 🚕",
+      "date": "2026-12-21",
+      "note": "CHECKCARD  1219 UBER *TRIP HELP.UBER.CO                     Christchurch    XXXXX4163XXXXXXXXXX5020                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-491c743e-3443-4b06-976d-98ea4d7897c5"
+    },
+    {
+      "name": "2026-12-21 伍尔沃斯",
+      "amount": 13.66,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1220  WOOLWORTHS NZ/                        MOORHOUSE\nsf:TRN-bd351e50-a5f1-4e00-98c4-407204e8283c"
+    },
+    {
+      "name": "2026-12-21 DOMI",
+      "amount": 24.68,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1220  DOMI                                  CHRISTCHURCH    XXXXX0263XXXXXXXXXX7573\nsf:TRN-a0c8e7dd-b33c-437d-a6d2-307b36d5423d"
+    },
+    {
+      "name": "2026-12-21 Hudson",
+      "amount": 13.42,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "PURCHASE   1220 Hudsons AKL Airport                         Auckland        XXXXX4163XXXXXXXXXX6059\nsf:TRN-8d897ee5-ac17-4784-b262-b81902d609de"
+    },
+    {
+      "name": "2026-12-21 RIBA",
+      "amount": 2.46,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  RIBA FISH AND CHIPS                   AUCKLAND        XXXXX0263XXXXXXXXXX0065\nsf:TRN-b02b5378-b8b0-42de-a2df-9f211d2800e7"
+    },
+    {
+      "name": "2026-12-21 RIBA",
+      "amount": 12.05,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  RIBA FISH AND CHIPS                   AUCKLAND        XXXXX0263XXXXXXXXXX9208\nsf:TRN-98fe6cae-6d44-4ee8-bbb9-5c9dae3a633a"
+    },
+    {
+      "name": "2026-12-21 Riba",
+      "amount": 3.56,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  RIBA FISH AND CHIPS                   AUCKLAND        XXXXX0263XXXXXXXXXX3533\nsf:TRN-8fa77a32-8f02-42b8-b81a-ea6a0f825a7d"
+    },
+    {
+      "name": "2026-12-21 RIBA",
+      "amount": 20.54,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  RIBA FISH AND CHIPS                   AUCKLAND        XXXXX0263XXXXXXXXXX0570\nsf:TRN-ce05252d-f157-43e1-965e-dfc0a7457da7"
+    },
+    {
+      "name": "2026-12-21 天马超市",
+      "amount": 5.48,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  SKYMART SUPERETTE                     OREWA           XXXXX0263XXXXXXXXXX3461\nsf:TRN-62d11ecd-472f-4d6b-8390-17de21cbac47"
+    },
+    {
+      "name": "2026-12-21 KFC",
+      "amount": 24.08,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-21",
+      "note": "MOBILE PURCHASE 1219  KFC FORT ST - 618                     AUCKLAND        XXXXX4663XXXXXXXXXX0633\nsf:TRN-769f290d-37a2-4dfd-8077-f666600a4b41"
+    },
+    {
+      "name": "2026-12-21 Uber 打车",
+      "amount": 31.79,
+      "currency": "USD",
+      "type": "支出",
+      "category": "交通 🚕",
+      "date": "2026-12-21",
+      "note": "CHECKCARD  1219 UBER *TRIP HELP.UBER.CO                     Christchurch    XXXXX4163XXXXXXXXXX5020\nsf:TRN-2ac0f394-109b-4d60-8205-99a14a707618"
+    },
+    {
+      "name": "2026-12-21 Uber 打车",
+      "amount": 28.94,
+      "currency": "USD",
+      "type": "支出",
+      "category": "交通 🚕",
+      "date": "2026-12-21",
+      "note": "PURCHASE   1218 UBER *TRIP HELP.UBER.CO                     XXX-XX28996  CA XXXXX3863XXXXXXXXXX4062\nsf:TRN-46c7ce68-bca1-46cb-b34f-e690be8c530d"
     },
     {
       "name": "借记卡网上支付 (账户9602)",
