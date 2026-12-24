@@ -1,7 +1,124 @@
 {
-  "updatedAt": "2026-12-22T23:11:23-06:00",
-  "rate": 6.712404,
+  "updatedAt": "2026-12-23T23:08:36-06:00",
+  "rate": 6.711443,
   "entries": [
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 128,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-23",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月23日网上支付支取人民币128.00元,交易后余额747.77【中国银行】"
+    },
+    {
+      "name": "2026-12-22 新世界",
+      "amount": 0.13,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1223  New World Wana                        Wanaka                                                      INTERNATIONAL TRANSACTION FEE\nsf:TRN-1a8117b6-bb34-4b61-bdb0-fd5adc50f5db"
+    },
+    {
+      "name": "2026-12-22 寿司",
+      "amount": 0.17,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1221  MR SUSHI VICTORIA                     CHRISTCHURCH    XXXXX0263XXXXXXXXXX3157                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-90c4096e-5893-4316-8b14-259ad648b0a5"
+    },
+    {
+      "name": "2026-12-22 Twizel",
+      "amount": 0.18,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1222  NEW ZEALAND ALPINE L                  TWIZEL          XXXXX0263XXXXXXXXXX7020                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-322096dd-926c-450c-a3b0-ead832d4995a"
+    },
+    {
+      "name": "2026-12-22 寿司",
+      "amount": 0.33,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1221  MR SUSHI VICTORIA                     CHRISTCHURCH    XXXXX0263XXXXXXXXXX3325                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-adb38049-436c-4fe2-b56e-7893b70e5d1b"
+    },
+    {
+      "name": "2026-12-22 鱼尾餐厅",
+      "amount": 0.95,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1221  FISHTAIL RESTAURANT                   LAKE TEKAPO     XXXXX0263XXXXXXXXXX2412                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-c8d37b6c-9541-4b3a-bab3-063a6074d5a7"
+    },
+    {
+      "name": "2026-12-22 新世界",
+      "amount": 0.95,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1222  New World Wana                        Wanaka                                                      INTERNATIONAL TRANSACTION FEE\nsf:TRN-7aee424e-649b-49a8-8de0-f47109646d4d"
+    },
+    {
+      "name": "2026-12-22 新世界",
+      "amount": 4.18,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1223  New World Wana                        Wanaka\nsf:TRN-f3f41082-07be-4dcb-8725-b71ac87d0083"
+    },
+    {
+      "name": "2026-12-22 新世界",
+      "amount": 31.82,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1222  New World Wana                        Wanaka\nsf:TRN-96e6ce1e-6492-4703-bb66-b9db9abf730e"
+    },
+    {
+      "name": "2026-12-22 Alpine",
+      "amount": 5.91,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1222  NEW ZEALAND ALPINE L                  TWIZEL          XXXXX0263XXXXXXXXXX7020\nsf:TRN-9d7972ba-8d56-4c84-9e81-4a6a6a5ea6ee"
+    },
+    {
+      "name": "2026-12-22 鱼尾餐厅",
+      "amount": 31.68,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1221  FISHTAIL RESTAURANT                   LAKE TEKAPO     XXXXX0263XXXXXXXXXX2412\nsf:TRN-49c6a662-5ad7-40cc-9ff1-c1be44209701"
+    },
+    {
+      "name": "2026-12-22 寿司先生",
+      "amount": 5.7,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1221  MR SUSHI VICTORIA                     CHRISTCHURCH    XXXXX0263XXXXXXXXXX3157\nsf:TRN-3ef84f2c-f319-491e-82d0-6c6814d648dc"
+    },
+    {
+      "name": "2026-12-22 寿司先生",
+      "amount": 10.85,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-22",
+      "note": "MOBILE PURCHASE 1221  MR SUSHI VICTORIA                     CHRISTCHURCH    XXXXX0263XXXXXXXXXX3325\nsf:TRN-8a4e6d26-c4f2-4956-b7d4-00731bac5846"
+    },
     {
       "name": "借记卡网上支付 (账户9602)",
       "amount": 128,
