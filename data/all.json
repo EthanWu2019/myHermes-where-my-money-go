@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-23T23:11:22-06:00",
-  "rate": 6.711443,
+  "updatedAt": "2026-12-24T23:07:36-06:00",
+  "rate": 6.6887,
   "entries": [
+    {
+      "name": "2026-12-23 TheCow",
+      "amount": 0.72,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-23",
+      "note": "MOBILE PURCHASE 1223  The Cow                               Queenstown                                                  INTERNATIONAL TRANSACTION FEE\nsf:TRN-3c5e4f1d-921c-432b-af08-af3c52d514ee"
+    },
+    {
+      "name": "2026-12-23 KAIKIKO",
+      "amount": 0.93,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-23",
+      "note": "MOBILE PURCHASE 1222  KAI KIKOKIKO                          WANAKA          XXXXX0263XXXXXXXXXX9152                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-ceb0b7bd-0dde-43a2-8d3d-0a34d0da2e46"
+    },
+    {
+      "name": "2026-12-23 奶牛",
+      "amount": 23.99,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-23",
+      "note": "MOBILE PURCHASE 1223  The Cow                               Queenstown\nsf:TRN-91466e71-3b06-4658-9310-3b016c3876fc"
+    },
+    {
+      "name": "2026-12-23 Kai",
+      "amount": 31,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-23",
+      "note": "MOBILE PURCHASE 1222  KAI KIKOKIKO                          WANAKA          XXXXX0263XXXXXXXXXX9152\nsf:TRN-aabdf3d8-dd07-477c-8a4a-cb12846da568"
+    },
     {
       "name": "借记卡网上支付 (账户9602)",
       "amount": 128,
