@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-24T23:11:25-06:00",
-  "rate": 6.6887,
+  "updatedAt": "2026-12-25T23:06:13-06:00",
+  "rate": 6.688591,
   "entries": [
+    {
+      "name": "2026-12-24 RAMEN",
+      "amount": 0.87,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-24",
+      "note": "MOBILE PURCHASE 1223  RAMEN RAMEN WANAKA                    WANAKA          XXXXX0263XXXXXXXXXX0183                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-108093dc-40ab-444b-a19c-f77cebe20a0e"
+    },
+    {
+      "name": "2026-12-24 天际线",
+      "amount": 2.16,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-24",
+      "note": "CHECKCARD  1223 SKYLINE QTN WEBSALES                        QUEENSTOWN      XXXXX6763XXXXXXXXXX7911                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-b094f850-7593-4cd8-9506-d9566d88af62"
+    },
+    {
+      "name": "2026-12-24 天际线",
+      "amount": 2.16,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-24",
+      "note": "CHECKCARD  1223 SKYLINE QTN WEBSALES                        QUEENSTOWN      XXXXX6763XXXXXXXXXX5593                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-52835352-bec0-43c8-bf7f-382b0a0b4388"
+    },
+    {
+      "name": "2026-12-24 CookUnity",
+      "amount": 104.22,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-24",
+      "note": "PURCHASE   1223 PAYPAL *COOKUNITYIN                         402-935-7733 NY XXXXX6263XXXXXXXXXX8701\nsf:TRN-b9e75713-584c-4525-bde5-5c3ca094d050"
+    },
+    {
+      "name": "2026-12-24 天际旅馆",
+      "amount": 3.34,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-24",
+      "note": "MOBILE PURCHASE 1223  SKYLINE HOSTS                         QUEENSTOWN      XXXXX2763XXXXXXXXXX5497\nsf:TRN-0ecafcff-78fc-415c-86bb-6317c26bb422"
+    },
+    {
+      "name": "2026-12-24 天际线",
+      "amount": 72.02,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-24",
+      "note": "CHECKCARD  1223 SKYLINE QTN WEBSALES                        QUEENSTOWN      XXXXX6763XXXXXXXXXX7911\nsf:TRN-ba686d14-a8f5-4bf6-b75b-7894173844f2"
+    },
+    {
+      "name": "2026-12-24 天际线",
+      "amount": 72.02,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-24",
+      "note": "CHECKCARD  1223 SKYLINE QTN WEBSALES                        QUEENSTOWN      XXXXX6763XXXXXXXXXX5593\nsf:TRN-b8c67b38-4558-4e3a-8b55-6f043b3b8048"
+    },
+    {
+      "name": "2026-12-24 RAMEN",
+      "amount": 28.86,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-24",
+      "note": "MOBILE PURCHASE 1223  RAMEN RAMEN WANAKA                    WANAKA          XXXXX0263XXXXXXXXXX0183\nsf:TRN-f4e3e493-c703-4a91-814c-f61cd4d7dd93"
+    },
     {
       "name": "2026-12-23 TheCow",
       "amount": 0.72,
