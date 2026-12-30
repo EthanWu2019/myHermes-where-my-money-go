@@ -1,7 +1,268 @@
 {
-  "updatedAt": "2026-12-28T23:11:35-06:00",
-  "rate": 6.691605,
+  "updatedAt": "2026-12-29T23:08:44-06:00",
+  "rate": 6.682196,
   "entries": [
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 762,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-30",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月30日网上支付支取人民币762.00元,交易后余额17953.70【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 1342,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-29",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月29日网上支付支取人民币1342.00元,交易后余额18715.70【中国银行】"
+    },
+    {
+      "name": "工资",
+      "amount": 20000,
+      "currency": "RMB",
+      "type": "收入",
+      "category": "工资 💰",
+      "date": "2026-12-29",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月29日收入(网银跨行)人民币20000.00元,交易后余额20057.70【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 24,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-29",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月29日网上支付支取人民币24.00元,交易后余额57.70【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 30,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-29",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月29日网上支付支取人民币30.00元,交易后余额81.70【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 98,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-29",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月29日网上支付支取人民币98.00元,交易后余额111.70【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 68,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-29",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月29日网上支付支取人民币68.00元,交易后余额209.70【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 68,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-29",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月29日网上支付支取人民币68.00元,交易后余额277.70【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 198,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-29",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月29日网上支付支取人民币198.00元,交易后余额345.70【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 178,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-29",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月29日网上支付支取人民币178.00元,交易后余额543.70【中国银行】"
+    },
+    {
+      "name": "2026-12-28 可口可乐",
+      "amount": 0.08,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1226  COCA-COLA EP NZ                       MT WELLINGTON   XXXXX4663XXXXXXXXXX3199                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-55744bad-6cb3-47ff-909e-1bb4be968bc7"
+    },
+    {
+      "name": "2026-12-28 海尼曼",
+      "amount": 0.1,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1227  HEINEMANN DUTY                        Mascot                                                      INTERNATIONAL TRANSACTION FEE\nsf:TRN-953fb239-e2eb-4788-ba86-46c347147c70"
+    },
+    {
+      "name": "2026-12-28 布雷肯",
+      "amount": 0.2,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1223  BRACKEN HALL                          MOSSBURN        XXXXX6763XXXXXXXXXX9099                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-0fef2b0a-fd2b-4a09-8ff1-145839966b3f"
+    },
+    {
+      "name": "2026-12-28 Night",
+      "amount": 0.2,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1225  CHURCH NIGHT 'N DAY FOO               QUEENSTOWN      XXXXX0263XXXXXXXXXX0153                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-d63d5dd3-5145-4c57-801d-199bd0aadfc9"
+    },
+    {
+      "name": "2026-12-28 日夜餐吧",
+      "amount": 0.33,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1224  CHURCH NIGHT 'N DAY FOO               QUEENSTOWN      XXXXX0263XXXXXXXXXX3566                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-686dcba1-a089-4989-93ea-4e2f399ad1bb"
+    },
+    {
+      "name": "2026-12-28 Opal",
+      "amount": 0.44,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1227  TFNSW OPAL FARE                       SYDNEY          XXXXX5263XXXXXXXXXX0650                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-88f42011-41df-46e3-9b27-d2a3a8661012"
+    },
+    {
+      "name": "2026-12-28 Opal",
+      "amount": 0.44,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1227  TFNSW OPAL FARE                       SYDNEY          XXXXX5263XXXXXXXXXX9942                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-22ddf1e1-1dd3-4ed5-8c98-aced04354c9d"
+    },
+    {
+      "name": "2026-12-28 Church",
+      "amount": 0.5,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1223  CHURCH NIGHT 'N DAY FOO               QUEENSTOWN      XXXXX0263XXXXXXXXXX7236                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-5df5ab41-7185-42aa-a399-be7e57b96a26"
+    },
+    {
+      "name": "2026-12-28 Opera",
+      "amount": 0.91,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1226  Opera Convenience Store               SYDNEY          XXXXX3363XXXXXXXXXX9804                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-7cf5b2eb-4a62-4325-b5a4-86aaa8284ace"
+    },
+    {
+      "name": "2026-12-28 海内曼",
+      "amount": 3.4,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1227  HEINEMANN DUTY                        Mascot\nsf:TRN-ec05d1d3-b3a4-4a0f-bff8-d50d6e430048"
+    },
+    {
+      "name": "2026-12-28 Opal",
+      "amount": 14.63,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1227  TFNSW OPAL FARE                       SYDNEY          XXXXX5263XXXXXXXXXX0650\nsf:TRN-0d4e92a0-a4fb-4e7f-ac09-44f558ef5fc4"
+    },
+    {
+      "name": "2026-12-28 Opal",
+      "amount": 14.63,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1227  TFNSW OPAL FARE                       SYDNEY          XXXXX5263XXXXXXXXXX9942\nsf:TRN-6e9248b2-929a-43a9-864f-43a4338c8222"
+    },
+    {
+      "name": "2026-12-28 Opera",
+      "amount": 30.4,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1226  Opera Convenience Store               SYDNEY          XXXXX3363XXXXXXXXXX9804\nsf:TRN-490b135a-79ca-48f7-9bf6-df30a5528cee"
+    },
+    {
+      "name": "2026-12-28 可口可乐",
+      "amount": 2.7,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1226  COCA-COLA EP NZ                       MT WELLINGTON   XXXXX4663XXXXXXXXXX3199\nsf:TRN-fc2d9f52-b4d2-4125-8d9a-8f396eed24bb"
+    },
+    {
+      "name": "2026-12-28 OpenAI",
+      "amount": 100,
+      "currency": "USD",
+      "type": "支出",
+      "category": "AI 🤖",
+      "date": "2026-12-28",
+      "note": "PURCHASE   1225 OPENAI *CHATGPT SUBSCR                      OPENAI.COM   CA XXXXX1663XXXXXXXXXX2388\nsf:TRN-a9924848-c9b9-4a6b-96e8-cbb851dc9bd4"
+    },
+    {
+      "name": "2026-12-28 FOO",
+      "amount": 6.56,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1225  CHURCH NIGHT 'N DAY FOO               QUEENSTOWN      XXXXX0263XXXXXXXXXX0153\nsf:TRN-731bc4a9-ee2e-4d9d-91c7-904546dbd3a2"
+    },
+    {
+      "name": "2026-12-28 Church",
+      "amount": 10.9,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1224  CHURCH NIGHT 'N DAY FOO               QUEENSTOWN      XXXXX0263XXXXXXXXXX3566\nsf:TRN-668a9b5d-d539-41b3-abea-e36d2504e904"
+    },
+    {
+      "name": "2026-12-28 Night",
+      "amount": 16.56,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1223  CHURCH NIGHT 'N DAY FOO               QUEENSTOWN      XXXXX0263XXXXXXXXXX7236\nsf:TRN-d379bada-9237-4aa0-8e7c-5454265d8036"
+    },
+    {
+      "name": "2026-12-28 MOBILE PURCHASE 1223 BRACKEN H…",
+      "amount": 6.63,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-28",
+      "note": "MOBILE PURCHASE 1223  BRACKEN HALL                          MOSSBURN        XXXXX6763XXXXXXXXXX9099\nsf:TRN-36d4456f-0c74-447f-991c-9fbd59d0b87b"
+    },
     {
       "name": "借记卡网上支付 (账户9602)",
       "amount": 26.07,
