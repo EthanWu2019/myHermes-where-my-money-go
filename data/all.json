@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-29T23:11:36-06:00",
-  "rate": 6.682196,
+  "updatedAt": "2026-12-30T23:10:15-06:00",
+  "rate": 6.675404,
   "entries": [
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 329,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-30",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月30日网上支付支取人民币329.00元,交易后余额12259.70【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 5365,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-30",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月30日网上支付支取人民币5365.00元,交易后余额12588.70【中国银行】"
+    },
     {
       "name": "借记卡网上支付 (账户9602)",
       "amount": 762,
@@ -10,6 +28,24 @@
       "category": "其他 📦",
       "date": "2026-12-30",
       "note": "中行短信原文: 您的借记卡账户9602，于12月30日网上支付支取人民币762.00元,交易后余额17953.70【中国银行】"
+    },
+    {
+      "name": "2026-12-29 Fantuan",
+      "amount": 45.66,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-29",
+      "note": "PURCHASE   1228 FANTUAN DELIVERY                            FANTUAN.CA   CA XXXXX2963XXXXXXXXXX7851\nsf:TRN-ea6863cb-105b-4f4f-a1ba-6b549e1425c5"
+    },
+    {
+      "name": "2026-12-29 Uber 打车",
+      "amount": 23.16,
+      "currency": "USD",
+      "type": "支出",
+      "category": "交通 🚕",
+      "date": "2026-12-29",
+      "note": "PURCHASE   1228 UBER *TRIP HELP.UBER.CO                     XXX-XX28996  CA XXXXX2963XXXXXXXXXX5073\nsf:TRN-9e15c2f6-6722-4337-bb43-5bb5433d1552"
     },
     {
       "name": "借记卡网上支付 (账户9602)",
@@ -255,7 +291,7 @@
       "note": "MOBILE PURCHASE 1223  CHURCH NIGHT 'N DAY FOO               QUEENSTOWN      XXXXX0263XXXXXXXXXX7236\nsf:TRN-d379bada-9237-4aa0-8e7c-5454265d8036"
     },
     {
-      "name": "2026-12-28 MOBILE PURCHASE 1223 BRACKEN H…",
+      "name": "2026-12-28 布拉肯霍尔",
       "amount": 6.63,
       "currency": "USD",
       "type": "支出",
