@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-30T23:12:55-06:00",
-  "rate": 6.675404,
+  "updatedAt": "2026-12-31T23:10:23-06:00",
+  "rate": 6.676298,
   "entries": [
+    {
+      "name": "借记卡入账 (账户9602)",
+      "amount": 85.87,
+      "currency": "RMB",
+      "type": "收入",
+      "category": "其他 📦",
+      "date": "2026-12-31",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月31日网上支付收入人民币85.87元,交易后余额17335.57【中国银行】"
+    },
+    {
+      "name": "借记卡入账 (账户9602)",
+      "amount": 4990,
+      "currency": "RMB",
+      "type": "收入",
+      "category": "工资 💰",
+      "date": "2026-12-31",
+      "note": "中行短信原文: 您的借记卡账户9602，于12月31日收入(网银跨行)人民币4990.00元,交易后余额17249.70【中国银行】"
+    },
+    {
+      "name": "2026-12-30 可口可乐",
+      "amount": 0.11,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-30",
+      "note": "MOBILE PURCHASE 1227  CocaColaEPP                           MASCOT          XXXXX7263XXXXXXXXXX0300                     INTERNATIONAL TRANSACTION FEE\nsf:TRN-9b30b908-dc6f-4ab3-8b94-6d13d8f94da5"
+    },
+    {
+      "name": "2026-12-30 学费",
+      "amount": 1500,
+      "currency": "USD",
+      "type": "支出",
+      "category": "学费 🎓",
+      "date": "2026-12-30",
+      "note": "WASHINGTON UNIVE DES:276331     ID:EF04119601                INDN:CHENGZE WU              CO ID:XXXXX36114 PPD\nsf:TRN-aba9fddf-1646-411d-9765-e4fc3ffe5d2b"
+    },
+    {
+      "name": "2026-12-30 学费",
+      "amount": 3000,
+      "currency": "USD",
+      "type": "支出",
+      "category": "学费 🎓",
+      "date": "2026-12-30",
+      "note": "WASHINGTON UNIVE DES:276331     ID:EF04119583                INDN:CHENGZE WU              CO ID:XXXXX36114 PPD\nsf:TRN-a2e1a003-6219-4b62-8e09-dd43d6c14270"
+    },
+    {
+      "name": "2026-12-30 Fantuan",
+      "amount": 63.96,
+      "currency": "USD",
+      "type": "支出",
+      "category": "饮食 🍜",
+      "date": "2026-12-30",
+      "note": "PURCHASE   1229 FANTUAN DELIVERY                            FANTUAN.CA   CA XXXXX2963XXXXXXXXXX6210\nsf:TRN-762b1ae3-a40e-48fa-974c-d2ad1e238afb"
+    },
+    {
+      "name": "2026-12-30 Amazon",
+      "amount": 32.54,
+      "currency": "USD",
+      "type": "支出",
+      "category": "电商 🛒",
+      "date": "2026-12-30",
+      "note": "PURCHASE   1229 AMAZON RETA* 549RO2QJ2                      WWW.AMAZON.COWA XXXXX3463XXXXXXXXXX5016\nsf:TRN-a6e40601-1bd4-42f8-b3dc-82959252cba4"
+    },
+    {
+      "name": "2026-12-30 可口可乐",
+      "amount": 3.6,
+      "currency": "USD",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-12-30",
+      "note": "MOBILE PURCHASE 1227  CocaColaEPP                           MASCOT          XXXXX7263XXXXXXXXXX0300\nsf:TRN-0e15c5c0-91c1-41bb-86e0-4aa0f764aed3"
+    },
     {
       "name": "借记卡网上支付 (账户9602)",
       "amount": 329,
@@ -5950,6 +6022,24 @@
       "category": "拨款 💸",
       "date": "2026-04-22",
       "note": "入账2万"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 1342,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-01-01",
+      "note": "中行短信原文: 您的借记卡账户9602，于01月01日网上支付支取人民币1342.00元,交易后余额15865.57【中国银行】"
+    },
+    {
+      "name": "借记卡网上支付 (账户9602)",
+      "amount": 128,
+      "currency": "RMB",
+      "type": "支出",
+      "category": "其他 📦",
+      "date": "2026-01-01",
+      "note": "中行短信原文: 您的借记卡账户9602，于01月01日网上支付支取人民币128.00元,交易后余额17207.57【中国银行】"
     }
   ]
 }
